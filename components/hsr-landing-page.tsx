@@ -41,9 +41,9 @@ const faqs = [
   ['How do I make the payment?', 'Payment is completed on the Razorpay page. Please review the final amount and merchant details there before paying.'],
 ]
 
-/* ---------- Weekly Monday 6:30 PM IST countdown ---------- */
+/* ---------- Weekly Monday 7:30 PM IST countdown ---------- */
 const IST_OFFSET = 5.5 * 60 * 60 * 1000
-const COUNTDOWN_CONFIG = { timeZone: 'Asia/Kolkata', weekday: 1, hour: 18, minute: 30 } as const
+const COUNTDOWN_CONFIG = { timeZone: 'Asia/Kolkata', weekday: 1, hour: 19, minute: 30 } as const
 
 function validateCountdownConfig() {
   if (
@@ -91,8 +91,8 @@ function Countdown({ compact = false, left, configError }: { compact?: boolean; 
   ]
 
   return (
-    <div className={`countdown ${compact ? 'countdown-compact' : ''}`} role="timer" aria-live="polite" aria-label={configError ?? (hasEnded ? 'Monday 6:30 PM IST deadline ended' : 'Time left until Monday 6:30 PM IST')}>
-      <div className="countdown-label">{configError ?? (hasEnded ? 'REGISTRATION WINDOW ENDED' : compact ? 'NEXT MONDAY · 6:30 PM IST' : 'NEXT MONDAY SESSION STARTS IN')}</div>
+    <div className={`countdown ${compact ? 'countdown-compact' : ''}`} role="timer" aria-live="polite" aria-label={configError ?? (hasEnded ? 'Monday 7:30 PM IST deadline ended' : 'Time left until Monday 7:30 PM IST')}>
+      <div className="countdown-label">{configError ?? (hasEnded ? 'REGISTRATION WINDOW ENDED' : compact ? 'NEXT MONDAY · 7:30 PM IST' : 'NEXT MONDAY SESSION STARTS IN')}</div>
       <div className="countdown-units">
         {units.map(({ label, value }) => (
           <div className="countdown-unit" key={label}><strong>{value}</strong><small>{label}</small></div>
